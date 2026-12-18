@@ -1,18 +1,18 @@
-# AshOS TV · interface web do PulseTV
+# AshOS TV · PulseTV web interface
 
-Esta versão mantém a página de apresentação na raiz e o player em [app/](app/). O nome PulseTV aparece nos títulos das duas páginas. Consulte também a [documentação técnica](DOCUMENTACAO.md) e a [licença](LICENSE-PROPRIETARY.txt).
+This edition keeps the landing page at the root and the player in [app/](app/). Both titles use the PulseTV name. See the [technical notes](DOCUMENTACAO.md) and [license](LICENSE-PROPRIETARY.txt).
 
-## No terminal
+## Terminal
 
-Na raiz do repositório, execute os comandos abaixo.
+Run these commands from the repository root.
 
 ```sh
-# Python 3 · Ctrl+C encerra o servidor
+# Python 3 · Press Ctrl+C to stop the server
 python -m http.server 8000 --bind 127.0.0.1 --directory "."
 ```
 
-## Notas de desenvolvimento
+## Development notes
 
-Abra [a página local](http://127.0.0.1:8000/app/index.html). A página carrega `bytepass.js`, `feeds_bundle.js`, `catalog_seed.js` e `app.js` em sequência. Se o catálogo estiver vazio, verifique primeiro os caminhos dos scripts na aba Rede. Use somente conteúdo autorizado para testar reprodução.
+Open the [local preview](http://127.0.0.1:8000/app/index.html). The page loads `bytepass.js`, `feeds_bundle.js`, `catalog_seed.js` and `app.js` in sequence. If the catalog is empty, check script paths in the Network panel. Use authorized media for playback tests.
 
-O servidor local entrega arquivos estáticos. Serviços externos e autenticação podem exigir configuração adicional. Para pacotes publicados, veja [PulseTV](https://github.com/zackdartdev/pulsetv/releases).
+The local server serves static files. Authentication and external services may require additional setup. See [PulseTV releases](https://github.com/zackdartdev/pulsetv/releases) for published builds.
